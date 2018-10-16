@@ -9,5 +9,4 @@
 
 * [Home](https://github.com/yagozardo/RegistroPontoOnline/wiki)
 * Documents
-  * [Requirements Document]()
-  * []()
+  * [Requirements Document](https://github.com/yagozardo/RegistroPontoOnline/wiki/Requirements-Document)
