@@ -2,9 +2,11 @@
 
 Welcome to Pontu Wiki. This wiki serves to compile all information about Pontu system.
 
-Nowadays, there are many solutions for digital time card management in the market, but there is a lack of a better solution for micro and medium-sized companies
-located in the region of Goiânia area.
+## About Pontu
+Nowadays, there are many solutions for digital time card management in the market, but there is a lack of a better solution for micro and medium-sized companies located in the region of Goiânia area.
+
 Pontu exists to solve this issue, improving the relationship between HR and employees of different companies, which faces difficulties with the control of working hours using extremely complex systems.
+
 As far as the market is concerned, Pontu aims to ensure small and medium-sized companies, offering a reliable and accessible time card management system.
 
 ## Documentation Index
