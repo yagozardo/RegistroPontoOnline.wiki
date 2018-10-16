@@ -1,4 +1,8 @@
-<img src="https://github.com/yagozardo/RegistroPontoOnline/blob/master/src/main/resources/static/img/logo/logo_pontu_145x48.png" style="display:block; margin: 0 auto;"/>
+<p align="center">
+  <p align="center">
+    <img src="https://github.com/yagozardo/RegistroPontoOnline/blob/master/src/main/resources/static/img/logo/logo_pontu_145x48.png"/>
+  </p>
+</p>
 
 **Wiki**
 ========
