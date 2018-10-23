@@ -10,3 +10,4 @@
 * [Home](https://github.com/yagozardo/RegistroPontoOnline/wiki)
 * Documents
   * [Requirements Document](https://github.com/yagozardo/RegistroPontoOnline/wiki/Requirements-Document)
+  * [Documento de Arquitetura](https://github.com/yagozardo/RegistroPontoOnline/wiki/Documento-de-Arquitetura)
