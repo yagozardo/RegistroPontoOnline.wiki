@@ -12,7 +12,7 @@ As far as the market is concerned, Pontu aims to ensure small and medium-sized c
 ## Documentation Index
 
 * [Requirements Document](https://github.com/yagozardo/RegistroPontoOnline/wiki/Requirements-Document)
-* [Documento de Arquitetura](https://github.com/yagozardo/RegistroPontoOnline/wiki/Documento-de-Arquitetura)
+* [Architecture Document](https://github.com/yagozardo/RegistroPontoOnline/wiki/Documento-de-Arquitetura)
 
 
 
