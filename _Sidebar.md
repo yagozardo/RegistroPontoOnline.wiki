@@ -11,3 +11,4 @@
 * Documents
   * [Requirements Document](https://github.com/yagozardo/RegistroPontoOnline/wiki/Requirements-Document)
   * [Documento de Arquitetura](https://github.com/yagozardo/RegistroPontoOnline/wiki/Documento-de-Arquitetura)
+  * [Modelo de Dados](https://github.com/yagozardo/RegistroPontoOnline/wiki/Modelo-de-Dados)
